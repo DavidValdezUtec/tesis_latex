@@ -1458,11 +1458,11 @@ INPUT ./images/vdi_muy_basico.png
 INPUT images/vdi_muy_basico.png
 INPUT ./images/vdi_muy_basico.png
 INPUT ./images/vdi_muy_basico.png
-INPUT ./images/gazebo.png
-INPUT ./images/gazebo.png
-INPUT images/gazebo.png
-INPUT ./images/gazebo.png
-INPUT ./images/gazebo.png
+INPUT ./images/gazebo1.png
+INPUT ./images/gazebo1.png
+INPUT images/gazebo1.png
+INPUT ./images/gazebo1.png
+INPUT ./images/gazebo1.png
 INPUT ./images/comunication_desired.png
 INPUT ./images/comunication_desired.png
 INPUT images/comunication_desired.png
