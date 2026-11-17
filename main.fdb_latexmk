@@ -1,12 +1,12 @@
 # Fdb version 3
-["bibtex main"] 1790197662 "main.aux" "main.bbl" "main" 1790804527
+["bibtex main"] 1793998429 "main.aux" "main.bbl" "main" 1794880132
   "./IEEEtran.bst" 1787711318 57748 7c8250ecf02814ce6ddc0cdbb63df1dd ""
-  "main.aux" 1790804526 34733 5de5dac47dcb437ac202f01e2390e8c6 "pdflatex"
+  "main.aux" 1794880132 34733 fc574c3dbe024142df530dcf400d36e9 "pdflatex"
   "referencias.bib" 1787711318 20555 00e8f77231eff7f68fd97cdb2ea14baf ""
   (generated)
   "main.bbl"
   "main.blg"
-["pdflatex"] 1790804519 "/home/david/Documentos/Tesis/tesis_latex/main.tex" "main.pdf" "main" 1790804527
+["pdflatex"] 1794880125 "/home/david/Documentos/Tesis/tesis_latex/main.tex" "main.pdf" "main" 1794880132
   "/etc/texmf/web2c/texmf.cnf" 1787710757 475 c0e671620eb5563b2130f56340a5fde8 ""
   "/home/david/Documentos/Tesis/tesis_latex/main.tex" 1787711318 3344 62ca51956a3e4356d922d002c2021de5 ""
   "/usr/share/texlive/texmf-dist/fonts/map/fontname/texfonts.map" 1577235249 3524 cb3e574dea2d1052e39280babc910dc8 ""
@@ -291,18 +291,18 @@
   "images/prueba_sutura.png" 1788393258 668869 a13d8bba3f509a70dae57da00f0012f7 ""
   "images/technical_geomagic_touch.png" 1787711318 1979457 e7636417a6ea40476a3b1df67a712f6c ""
   "images/vdi_muy_basico.png" 1787711318 66872 9f95235f28fc1f7a5efd3e2ba68e712c ""
-  "main.aux" 1790804526 34733 5de5dac47dcb437ac202f01e2390e8c6 "pdflatex"
-  "main.bbl" 1790197662 14139 bd0debc42fc9c9dd2dc23baac9e59e5d "bibtex main"
-  "main.lof" 1790804526 6219 4b74757fab373514232a99c6c37fbd04 "pdflatex"
-  "main.lot" 1790804526 1438 1fdaf65265d713c84f0e0913fe5dbb71 "pdflatex"
-  "main.out" 1790804526 21036 548172505dd3712da8d9e36007ce5b69 "pdflatex"
+  "main.aux" 1794880132 34733 fc574c3dbe024142df530dcf400d36e9 "pdflatex"
+  "main.bbl" 1793998429 14139 bd0debc42fc9c9dd2dc23baac9e59e5d "bibtex main"
+  "main.lof" 1794880132 6219 504bbb81b48a71ebcee3f67117fafb7c "pdflatex"
+  "main.lot" 1794880132 1438 c62d38db297d902c1e2a9dcb51befdcc "pdflatex"
+  "main.out" 1794880132 21036 cfc9a599eebe96e0b1446efb12fe5b25 "pdflatex"
   "main.tex" 1787711318 3344 62ca51956a3e4356d922d002c2021de5 ""
-  "main.toc" 1790804526 8587 bdf48bf2036879193d2c1f88357258b2 "pdflatex"
+  "main.toc" 1794880132 8587 bca07321a8c7a8346341da4b8fc7a157 "pdflatex"
   "secciones/abstract.tex" 1788549451 1536 c1aa03d36f972ff8feffcd75647ebce5 ""
   "secciones/anexos.tex" 1788393738 363 9e7b1931ff091f738df5a4589fa69a1d ""
   "secciones/capitulo1.tex" 1787711318 10028 495b853f4c484703d679268594c46766 ""
   "secciones/capitulo2.tex" 1787711318 62893 4903f44cbbd59d158ffdaffa49e07485 ""
-  "secciones/capitulo4.tex" 1790798307 24164 610a74ce41232613d880e880b17142cb ""
+  "secciones/capitulo4.tex" 1794880125 24492 0116fadcbe2511c2565586ca765179fe ""
   "secciones/capitulo5.tex" 1790804519 19550 eba80951bf539de0225bf77122d5454d ""
   "secciones/conclusiones.tex" 1787711318 1999 c7466a804dd5aa1f8eb33dfc9755a147 ""
   "secciones/introduccion.tex" 1788549378 12565 26ffe9730f545d11a896facf5acd6d87 ""

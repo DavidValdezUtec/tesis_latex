@@ -471,7 +471,7 @@ Resultados. La curva helicoidal, cuya amplitud crece de forma exponencial
 desde el punto inicial hasta un radio máximo \(A\) con constante de tiempo
 \(1/c_0\), se define como:
 
-\begin{equation}[H]
+\begin{equation}H 
 	\begin{cases}
 		x(t) = x_0 + A_x\left(1-e^{-c_0 t}\right)\sin(\omega_n t) \\
 		y(t) = y_0 + A_y\left(1-e^{-c_0 t}\right)\cos(\omega_n t) \\
@@ -479,24 +479,29 @@ desde el punto inicial hasta un radio máximo \(A\) con constante de tiempo
 	\end{cases}
 \end{equation}
 
+\begin{equation}
+	R = r(t) = r_0 + A(1-e^{-c_0 t})
+\end{equation}
+
 Tabla de constantes:
 
 \begin{table}[H]
 	\centering
-	\begin{tabular}{| c | c | c |}
+	\begin{tabular}{| c | c | c | c | c |}
 		\hline
-		Variable            & Símbolo      & Valor               \\
+		Variable            & Símbolo      & X              & Y         & Z \\
 		\hline
-		Amplitud            & \(A_i\)      & \(0.1\) m           \\
+		Amplitud            & \(A_i\)      & \(-0.3\) m      & \(-0.3\) m & \(0.2\) m \\
 		\hline
-		Frecuencia          & \(\omega_n\) & \(2\pi\) rad/s      \\
+		Frecuencia          & \(\omega_n\) & \multicolumn{3}{c|}{\(2\pi\) rad/s} \\
 		\hline
-		Constante de tiempo & \(c_0\)      & \(0.05\) s\(^{-1}\) \\
+		Constante de tiempo & \(c_0\)      & \multicolumn{3}{c|}{\(0.05\) s\(^{-1}\)} \\
 		\hline
 	\end{tabular}
 	\caption{Constantes de la trayectoria helicoidal}
 	\label{tab:constantes_trayectoria_helicoidal}
 \end{table}
+
 
 donde \(x_0\), \(y_0\) y \(z_0\) son las coordenadas del punto inicial de la
 trayectoria tomadas
@@ -512,11 +517,13 @@ teleoperación en el que el operador guio el efector final del UR5 a través del
 Geomagic Touch, registrando el seguimiento del robot respecto al movimiento
 comandado por el operador en los tres ejes cartesianos. Se medieron los errores
 de seguimiento en cada eje cartesiano (\(x\), \(y\), \(z\)) tomando como
-consideración
-una frecuencia de control de \(250\) Hz, coincidente con la frecuencia de control
-del UR5. El esfuerzo de control \(\mu\) en cada articulación se calculó
-siguiendo una saturación obtenida de los esfuerzos máximos de torque segun el
+consideración movimientos de traslación y rotación, así como distintas
+intensidades de movimiento, desde movimientos suaves hasta movimientos más
+rápidos y bruscos. La prueba se realizó con una frecuencia de control de \(250\) Hz, coincidente con la frecuencia de
+control del UR5. El esfuerzo de control \(\mu\) en cada articulación se calculó
+respetando una saturación obtenida de los esfuerzos máximos de torque segun el
 fabricante, y se registró el tiempo de finalización de la tarea.
+
 
 \subsection{Validación con el banco de trabajo}
 
