@@ -65,23 +65,29 @@ utilizando el método de Denavit-Hartenberg, lo que permitió determinar la
 posición en tiempo real del efector final con base en los valores articulares y
 facilitar su integración en la plataforma de simulación.
 \begin{table}[H]
-	\begin{center}
-		\begin{tabular}{| c | c | c | c | c |}
-			\hline
-			i & \(d_i\)    & \(\theta_i\)  & \(a_i\)    & \(\alpha_i\)       \\ \hline
-			1 & \(0.1625\) & \(q_1\)       & \(0\)      & \(-\frac{\pi}{2}\) \\ \hline
-			2 & \(0\)      & \(q_2\)       & \(0.425\)  & \(0\)              \\ \hline
-			3 & \(0\)      & \(q_3\)       & \(0.3922\) & \(0\)              \\ \hline
-			4 & \(0.1333\) & \(q_4 - \pi\) & \(0\)      & \(\frac{\pi}{2}\)  \\ \hline
-			5 & \(0.0997\) & \(q_5+\pi\)   & \(0\)      & \(\frac{\pi}{2}\)  \\ \hline
-			6 & \(0.0996\) & \(q_6\)       & \(0\)      & \(0\)              \\ \hline
+	\centering
+	\caption{Tabla de parámetros Denavit-Hartenberg}
+	\label{tab:DH}
+		\begin{tabular}{ccccc}
+			\toprule
+			i & \(d_i\)   & \(\theta_i\)  & \(a_i\)    & \(\alpha_i\)       \\ 
+			\midrule
+			1 & \(0.1625\) & \(q_1\)       & \(0\)      & \(-\frac{\pi}{2}\) \\ 
+		
+			2 & \(0\)      & \(q_2\)       & \(0.425\)  & \(0\)              \\ 
+		
+			3 & \(0\)      & \(q_3\)       & \(0.3922\) & \(0\)              \\ 
+		
+			4 & \(0.1333\) & \(q_4 - \pi\) & \(0\)      & \(\frac{\pi}{2}\)  \\ 
+		
+			5 & \(0.0997\) & \(q_5+\pi\)   & \(0\)      & \(\frac{\pi}{2}\)  \\ 
+		
+			6 & \(0.0996\) & \(q_6\)       & \(0\)      & \(0\)              \\ 
+			\bottomrule
 		\end{tabular}
-		\caption{Tabla de parámetros Denavit-Hartenberg}
-		\label{tab:DH}
-
-	\end{center}
 
 \end{table}
+
 En paralelo, se configuró un entorno virtual en Gazebo v11, utilizando ROS 2
 Humble como marco de trabajo. Al poder simular las condiciones físicas reales,
 como la gravedad, y las interacciones con objetos simulados, se logró realizar
@@ -121,20 +127,23 @@ teleoperación.
 
 \subsection{Interfaz háptica-robótica}
 
-Para enlazar el sistema háptico, se utiliza el software que brinda la empresa
-3D Systems para el sistema operativo Linux. Este software de OpenHaptics
-permite desarrollar el controlador en C/C++. De esta forma, dado que los robots
-manipuladores también se controlan en este sistema operativo, el intercambio de
-información se realiza mediante la publicación y suscripción de nodos en ROS.
-Además, teniendo en cuenta que el robot manipulador es teleoperado, se controla
-principalmente la parte del efector final con la punta del lápiz que porta el
-dispositivo háptico, ya que la forma del controlador y la del brazo no son
-similares; sin embargo, se busca que ambos lleguen a tener posiciones similares
-para que el movimiento sea más fluido. Asimismo, se implementa una interfaz
-gráfica donde se puede observar el movimiento del robot en tiempo real con
-Rviz. Estas tareas son similares a las descritas en
-\cite{teleoperation_irb120_geomagic}, donde se realizó un proceso similar para
-un robot ABB IRB 120.
+Para comunicarse con el sistema háptico (lectura y escritura de datos), se utiliza la versión del software que brinda la empresa
+3D Systems desarrollada para Linux con el objetivo de incluirlo en nodo de ROS2. De esta forma, dado que los robots
+manipuladores también se controlan con el driver del fabricante desarrollado
+ROS2 para Linux, el intercambio de información se realiza en un mismo ecosistema.
+Además, teniendo en cuenta que el robot manipulador se controla mediante
+teleoperación, se sincroniza el movimiento del efector final del robot con el movimiento del
+efector final del dispositivo háptico, (la punta del lápiz) que porta el dispositivo háptico.
+
+Ya que la orientacion del controlador y la del brazo no son coincidentes;
+se realizó una transformación de coordenadas para que el movimiento del efector
+final del robot sea similar al del dispositivo háptico, asegurando
+un movimiento fluido e intuitivo. Estas tareas son similares a 
+las descritas en \cite{teleoperation_irb120_geomagic}, donde se realizó un proceso similar para
+un robot ABB IRB 120. Por otro lado, se implementó una interfaz
+gráfica donde se puede observar el movimiento de los robots mediante la camara, 
+analizar el movimiento general del sistema en Rviz y medir el seguimiento a las 
+trayectorias  generads mediante graficas en tiempo real. 
 
 \begin{figure}[H]
 	\centering
@@ -363,10 +372,10 @@ los puertos ModBus para los grippers.
 El control y la lógica de funcionamiento de cada esquema de control se
 trabajaron en nodos de ROS desarrollados en C++, esto debido a la necesidad de
 reducir los tiempos de ejecución que se requieren en el bucle principal de
-control. Se dividió la lógica interna de cada controlador en nodos que al ser
-compilados generan librerías internas que pueden ser usadas por distintos nodos
+control. Se dividió la lógica interna de cada controlador en nodos independientes que al ser
+compilados generan librerías internas que pueden ser usadas por otros nodos
 dentro del espacio de trabajo, reduciendo la carga computacional al no
-necesitar la carga de variables o funciones extras. Por otro lado, cada nodo se
+necesitar la carga de variables o definir funciones extras. Por otro lado, cada nodo se
 desarrolló para poder admitir argumentos y un espacio de trabajo independiente,
 por lo que se pudo usar el mismo nodo para los dos robots del banco de trabajo
 sin problemas.

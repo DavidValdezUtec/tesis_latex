@@ -53,43 +53,44 @@
 \contentsline {subsection}{\numberline {2.8.1}Estructura}{48}{subsection.96}%
 \contentsline {subsection}{\numberline {2.8.2}Nodos y Tópicos}{49}{subsection.97}%
 \contentsline {subsection}{\numberline {2.8.3}Lanzadores}{50}{subsection.99}%
-\contentsline {section}{\numberline {2.9}Interfaces gráficas en ROS}{50}{section.100}%
-\contentsline {subsection}{\numberline {2.9.1}Rviz}{51}{subsection.102}%
-\contentsline {subsection}{\numberline {2.9.2}Gazebo}{52}{subsection.104}%
-\contentsline {subsection}{\numberline {2.9.3}Qt5}{53}{subsection.106}%
-\contentsline {chapter}{\numberline {III}MARCO METODOLÓGICO}{54}{chapter.107}%
-\contentsline {section}{\numberline {3.1}Metodología de desarrollo basada en la norma VDI 2206}{54}{section.108}%
-\contentsline {section}{\numberline {3.2}Diseño del sistema robótico}{56}{section.114}%
-\contentsline {section}{\numberline {3.3}Implementación del sistema de control}{57}{section.118}%
-\contentsline {subsection}{\numberline {3.3.1}Interfaz háptica-robótica}{58}{subsection.119}%
-\contentsline {subsection}{\numberline {3.3.2}Control por optimización}{59}{subsection.121}%
-\contentsline {subsection}{\numberline {3.3.3}Control por modo deslizante}{61}{subsection.128}%
-\contentsline {subsection}{\numberline {3.3.4}Control por impedancia}{62}{subsection.131}%
-\contentsline {subsection}{\numberline {3.3.5}Frecuencia de control y conversión de torque a posición}{63}{subsection.133}%
-\contentsline {section}{\numberline {3.4}Interfaz de lanzador}{64}{section.135}%
-\contentsline {subsection}{\numberline {3.4.1}Lógica en C++}{64}{subsection.136}%
-\contentsline {subsection}{\numberline {3.4.2}Interfaz en Python}{65}{subsection.137}%
-\contentsline {section}{\numberline {3.5}Diseño y fabricación de adaptadores}{66}{section.139}%
-\contentsline {subsection}{\numberline {3.5.1}Adaptador de una pinza genérica para el gripper Robotiq 2F‑85 para UR5}{66}{subsection.140}%
-\contentsline {subsection}{\numberline {3.5.2}Adaptador del efector final del Geomagic Touch para sutura}{67}{subsection.142}%
-\contentsline {section}{\numberline {3.6}Validación experimental}{67}{section.144}%
-\contentsline {subsection}{\numberline {3.6.1}Pruebas de seguimiento a trayectoria}{68}{subsection.145}%
-\contentsline {subsection}{\numberline {3.6.2}Validación de teleoperación}{69}{subsection.149}%
-\contentsline {subsection}{\numberline {3.6.3}Validación con el banco de trabajo}{69}{subsection.150}%
-\contentsline {chapter}{\numberline {IV}RESULTADOS}{70}{chapter.151}%
-\contentsline {section}{\numberline {4.1}Trayectorias de prueba}{70}{section.152}%
-\contentsline {section}{\numberline {4.2}Comparación de arquitecturas de control}{71}{section.155}%
-\contentsline {subsection}{\numberline {4.2.1}Control por impedancia}{73}{subsection.156}%
-\contentsline {subsubsection}{\numberline {4.2.1.1}Trayectoria recta}{73}{subsubsection.157}%
-\contentsline {subsubsection}{\numberline {4.2.1.2}Curva helicoidal}{75}{subsubsection.161}%
-\contentsline {subsection}{\numberline {4.2.2}Control por modo deslizante}{78}{subsection.165}%
-\contentsline {subsubsection}{\numberline {4.2.2.1}Trayectoria recta}{78}{subsubsection.166}%
-\contentsline {subsection}{\numberline {4.2.3}Optimización cuadrática (QP)}{81}{subsection.170}%
-\contentsline {subsubsection}{\numberline {4.2.3.1}Trayectoria recta}{81}{subsubsection.171}%
-\contentsline {subsubsection}{\numberline {4.2.3.2}Curva helicoidal}{84}{subsubsection.175}%
-\contentsline {subsection}{\numberline {4.2.4}Síntesis comparativa}{86}{subsection.179}%
-\contentsline {section}{\numberline {4.3}Validación de teleoperación}{88}{section.182}%
-\contentsline {section}{\numberline {4.4}Validación con el banco de trabajo}{90}{section.186}%
-\contentsline {section}{\bfseries CONCLUSIONES }{92}{chapter*.188}%
-\contentsline {section}{\bfseries RECOMENDACIONES}{93}{chapter*.189}%
-\contentsline {section}{\bfseries ANEXOS}{100}{section*.192}%
+\contentsline {subsection}{\numberline {2.8.4}Micro-ROS}{50}{subsection.100}%
+\contentsline {section}{\numberline {2.9}Interfaces gráficas en ROS}{51}{section.102}%
+\contentsline {subsection}{\numberline {2.9.1}Rviz}{52}{subsection.104}%
+\contentsline {subsection}{\numberline {2.9.2}Gazebo}{53}{subsection.106}%
+\contentsline {subsection}{\numberline {2.9.3}Qt5}{54}{subsection.108}%
+\contentsline {chapter}{\numberline {III}MARCO METODOLÓGICO}{55}{chapter.109}%
+\contentsline {section}{\numberline {3.1}Metodología de desarrollo basada en la norma VDI 2206}{55}{section.110}%
+\contentsline {section}{\numberline {3.2}Diseño del sistema robótico}{57}{section.116}%
+\contentsline {section}{\numberline {3.3}Implementación del sistema de control}{58}{section.120}%
+\contentsline {subsection}{\numberline {3.3.1}Interfaz háptica-robótica}{59}{subsection.121}%
+\contentsline {subsection}{\numberline {3.3.2}Control por optimización}{60}{subsection.123}%
+\contentsline {subsection}{\numberline {3.3.3}Control por modo deslizante}{62}{subsection.130}%
+\contentsline {subsection}{\numberline {3.3.4}Control por impedancia}{63}{subsection.133}%
+\contentsline {subsection}{\numberline {3.3.5}Frecuencia de control y conversión de torque a posición}{64}{subsection.135}%
+\contentsline {section}{\numberline {3.4}Interfaz de lanzador}{65}{section.137}%
+\contentsline {subsection}{\numberline {3.4.1}Lógica en C++}{65}{subsection.138}%
+\contentsline {subsection}{\numberline {3.4.2}Interfaz en Python}{66}{subsection.139}%
+\contentsline {section}{\numberline {3.5}Diseño y fabricación de adaptadores}{67}{section.141}%
+\contentsline {subsection}{\numberline {3.5.1}Adaptador de una pinza genérica para el gripper Robotiq 2F‑85 para UR5}{67}{subsection.142}%
+\contentsline {subsection}{\numberline {3.5.2}Adaptador del efector final del Geomagic Touch para sutura}{68}{subsection.144}%
+\contentsline {section}{\numberline {3.6}Validación experimental}{68}{section.146}%
+\contentsline {subsection}{\numberline {3.6.1}Pruebas de seguimiento a trayectoria}{69}{subsection.147}%
+\contentsline {subsection}{\numberline {3.6.2}Validación de teleoperación}{70}{subsection.151}%
+\contentsline {subsection}{\numberline {3.6.3}Validación con el banco de trabajo}{70}{subsection.152}%
+\contentsline {chapter}{\numberline {IV}RESULTADOS}{71}{chapter.153}%
+\contentsline {section}{\numberline {4.1}Trayectorias de prueba}{71}{section.154}%
+\contentsline {section}{\numberline {4.2}Comparación de arquitecturas de control}{72}{section.157}%
+\contentsline {subsection}{\numberline {4.2.1}Control por impedancia}{74}{subsection.158}%
+\contentsline {subsubsection}{\numberline {4.2.1.1}Trayectoria recta}{74}{subsubsection.159}%
+\contentsline {subsubsection}{\numberline {4.2.1.2}Curva helicoidal}{76}{subsubsection.163}%
+\contentsline {subsection}{\numberline {4.2.2}Control por modo deslizante}{79}{subsection.167}%
+\contentsline {subsubsection}{\numberline {4.2.2.1}Trayectoria recta}{79}{subsubsection.168}%
+\contentsline {subsection}{\numberline {4.2.3}Optimización cuadrática (QP)}{82}{subsection.172}%
+\contentsline {subsubsection}{\numberline {4.2.3.1}Trayectoria recta}{82}{subsubsection.173}%
+\contentsline {subsubsection}{\numberline {4.2.3.2}Curva helicoidal}{85}{subsubsection.177}%
+\contentsline {subsection}{\numberline {4.2.4}Síntesis comparativa}{87}{subsection.181}%
+\contentsline {section}{\numberline {4.3}Validación de teleoperación}{89}{section.184}%
+\contentsline {section}{\numberline {4.4}Validación con el banco de trabajo}{91}{section.188}%
+\contentsline {section}{\bfseries CONCLUSIONES }{93}{chapter*.190}%
+\contentsline {section}{\bfseries RECOMENDACIONES}{94}{chapter*.191}%
+\contentsline {section}{\bfseries ANEXOS}{101}{section*.194}%

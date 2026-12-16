@@ -1431,6 +1431,11 @@ INPUT ./images/nodo_topico.png
 INPUT images/nodo_topico.png
 INPUT ./images/nodo_topico.png
 INPUT ./images/nodo_topico.png
+INPUT ./images/micro-ROS_big_logo.png
+INPUT ./images/micro-ROS_big_logo.png
+INPUT images/micro-ROS_big_logo.png
+INPUT ./images/micro-ROS_big_logo.png
+INPUT ./images/micro-ROS_big_logo.png
 INPUT ./images/ejemplo_interfaz.png
 INPUT ./images/ejemplo_interfaz.png
 INPUT images/ejemplo_interfaz.png

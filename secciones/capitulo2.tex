@@ -1244,16 +1244,34 @@ Si bien los nodos y tópicos funcionan de manera que crean una red de
 comunicación compleja, estos necesitan ser inicializados primero. A su vez cada
 nodo puede usar una variedad de parámetros distintos o archivos de
 configuración que se encuentran en otros paquetes. Para agilizar la ejecución
-de sistemas más complejos se desarrollaron los paquetes lanzadores. Estos
+de sistemas más complejos se desarrollan los paquetes lanzadores. Estos
 paquetes ordenan y permiten gestionar los distintos nodos necesarios para el
 funcionamiento correcto del sistema creado. Un lanzador permite llamar a los
 distintos paquetes que se encuentren en el entorno de ROS, iniciar ejecutables,
 llamar archivos de configuración, definir parámetros necesarios para iniciar
-nodos de forma adecuada, incluso llamar a otros lanzadores.
+nodos de forma adecuada e incluso llamar a otros lanzadores.
 
-Actualmente existen dos formas de definir un lanzador, mediante un archivo XML
+ROS recomienda el uso de tres formas de definir un lanzador; mediante un archivo XML, YAML
 o mediante Python, ambas ofrecen funciones similares bajo sus formas de
 descripción y nomenclaturas.
+
+\subsection{Micro-ROS}
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.5\linewidth]{images/micro-ROS_big_logo.png}
+    \caption{Logo}
+    \label{fig:placeholder}
+\end{figure}
+
+Micro-ROS es una extensión de ROS2 que permite ejecutar nodos en microcontroladores
+con recursos limitados. Entre los microcontroladores
+compatibles se encuentran los de la familia ARM Cortex-M y Xtensa Lx6, que son ampliamente
+utilizados en aplicaciones de robótica y sistemas embebidos. Micro-ROS
+proporciona una capa de abstracción que facilita la integración de estos
+microcontroladores en el ecosistema ROS2, permitiendo la comunicación con otros
+nodos y la utilización de servicios y tópicos de manera eficiente.
+
 
 \section{Interfaces gráficas en ROS}
 
